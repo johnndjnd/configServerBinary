@@ -1,0 +1,17 @@
+[redis]
+  host = "localhost"
+  port = 6379
+  password = "Cfi123_"
+
+[[server]]
+  host = "localhost"
+  port = 10001
+
+
+[client]
+  host = "127.0.0.1"
+  port = 10091
+
+[configServer]
+  host = "localhost"
+  port = 8080

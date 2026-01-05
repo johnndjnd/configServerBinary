@@ -1,0 +1,31 @@
+2026-01-04 17:01:23.703664 [info] : Updating service config - Group: BTC, Key: aa_algo
+2026-01-04 17:01:23.703701 [info] : Updating service config - Group: BTC, Key: general
+2026-01-04 17:01:23.703826 [info] : Updating service config - Group: BTC, Key: FO_Group
+2026-01-04 17:01:23.703834 [info] : Redis XGROUP CREATE: BUSYGROUP Consumer Group name already exists
+2026-01-04 17:01:23.703911 [info] : 清理pending消息...
+2026-01-04 17:01:23.703973 [info] : Updating service config - Group: BTC, Key: FO_Theta
+2026-01-04 17:01:23.704002 [info] : Updating service config - Group: BTC, Key: pq_algo
+2026-01-04 17:01:23.704032 [info] : 配置服务器启动，监听 Redis Stream: config-stream
+2026-01-04 17:01:23.704042 [info] : Updating service config - Group: BTC, Key: FO_Instrument
+2026-01-04 17:01:23.704088 [info] : Updating service config - Group: BTC, Key: fo_group
+2026-01-04 17:01:23.704131 [info] : Updating service config - Group: BTC, Key: noArb
+2026-01-04 17:01:23.704175 [info] : Updating service config - Group: BTC, Key: ah_algo
+2026-01-04 17:01:23.704217 [info] : Updating service config - Group: BTC, Key: hedge_volatility
+2026-01-04 17:01:23.704261 [info] : Updating service config - Group: BTC, Key: fo_theta
+2026-01-04 17:01:23.704303 [info] : Updating service config - Group: BTC, Key: BTC_General
+2026-01-04 17:01:23.704344 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-04 17:01:23.704391 [info] : Updating service config - Group: BTC, Key: hh_algo
+2026-01-04 17:01:23.704498 [info] : gRPC Server listening on 0.0.0.0:10001
+2026-01-04 17:01:23.704543 [info] : Updating service config - Group: Global, Key: scope
+2026-01-04 17:01:23.704571 [info] : Updating service config - Group: Global, Key: pricing_intervals
+2026-01-04 17:01:23.704592 [info] : Updating service config - Group: Global, Key: qcp_risk_params
+2026-01-04 17:01:23.704613 [info] : Updating service config - Group: Global, Key: quote_currency_pricing
+2026-01-04 17:01:23.704634 [info] : Updating service config - Group: Global, Key: pq_algo
+2026-01-04 17:01:23.704655 [info] : Updating service config - Group: Global, Key: staleness
+2026-01-04 17:01:23.704676 [info] : Updating service config - Group: Global, Key: general
+2026-01-04 17:01:23.704697 [info] : Updating service config - Group: Global, Key: epe
+2026-01-04 17:01:23.704717 [info] : Updating service config - Group: Global, Key: fees
+2026-01-04 17:01:23.704810 [info] : Updating service config - Group: test, Key: a
+2026-01-04 17:01:23.704835 [info] : Updating service config - Group: test, Key: dwas
+2026-01-04 17:01:23.704882 [info] : Updating service config - Group: test, Key: key
+2026-01-04 17:01:23.704965 [info] : Updating service config - Group: ETH, Key: fo_group
