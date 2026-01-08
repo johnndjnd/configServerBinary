@@ -1,0 +1,6999 @@
+2026-01-06 02:58:27.037783 [info] : Redis XGROUP CREATE: BUSYGROUP Consumer Group name already exists
+2026-01-06 02:58:27.037810 [info] : 清理pending消息...
+2026-01-06 02:58:27.037973 [info] : 已ACK pending消息: 1767668305017-0
+2026-01-06 02:58:27.038093 [info] : 配置服务器启动，监听 Redis Stream: config-stream
+2026-01-06 02:58:27.038324 [info] : Updating service config - Group: BTC, Key: aa_algo
+2026-01-06 02:58:27.038386 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 02:58:27.038411 [info] : Updating service config - Group: BTC, Key: FO_Group
+2026-01-06 02:58:27.038432 [info] : Updating service config - Group: BTC, Key: FO_Theta
+2026-01-06 02:58:27.038453 [info] : Updating service config - Group: BTC, Key: pq_algo
+2026-01-06 02:58:27.038474 [info] : Updating service config - Group: BTC, Key: FO_Instrument
+2026-01-06 02:58:27.038494 [info] : Updating service config - Group: BTC, Key: fo_group
+2026-01-06 02:58:27.038515 [info] : Updating service config - Group: BTC, Key: noArb
+2026-01-06 02:58:27.038536 [info] : Updating service config - Group: BTC, Key: ah_algo
+2026-01-06 02:58:27.038558 [info] : Updating service config - Group: BTC, Key: hedge_volatility
+2026-01-06 02:58:27.038579 [info] : Updating service config - Group: BTC, Key: fo_theta
+2026-01-06 02:58:27.038599 [info] : Updating service config - Group: BTC, Key: BTC_General
+2026-01-06 02:58:27.038620 [info] : Updating service config - Group: BTC, Key: mds
+2026-01-06 02:58:27.038641 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 02:58:27.038668 [info] : Updating service config - Group: BTC, Key: hh_algo
+2026-01-06 02:58:27.038740 [info] : gRPC Server listening on 0.0.0.0:10001
+2026-01-06 02:58:27.038842 [info] : Updating service config - Group: Global, Key: scope
+2026-01-06 02:58:27.038872 [info] : Updating service config - Group: Global, Key: pricing_intervals
+2026-01-06 02:58:27.038893 [info] : Updating service config - Group: Global, Key: qcp_risk_params
+2026-01-06 02:58:27.038914 [info] : Updating service config - Group: Global, Key: quote_currency_pricing
+2026-01-06 02:58:27.038935 [info] : Updating service config - Group: Global, Key: pq_algo
+2026-01-06 02:58:27.038956 [info] : Updating service config - Group: Global, Key: staleness
+2026-01-06 02:58:27.038977 [info] : Updating service config - Group: Global, Key: general
+2026-01-06 02:58:27.038997 [info] : Updating service config - Group: Global, Key: epe
+2026-01-06 02:58:27.039018 [info] : Updating service config - Group: Global, Key: fees
+2026-01-06 02:58:27.039114 [info] : Updating service config - Group: test, Key: a
+2026-01-06 02:58:27.039139 [info] : Updating service config - Group: test, Key: dwas
+2026-01-06 02:58:27.039161 [info] : Updating service config - Group: test, Key: key
+2026-01-06 02:58:27.039248 [info] : Updating service config - Group: ETH, Key: fo_group
+2026-01-06 02:58:40.628598 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 600000,
+                "advanceSmoothMs": 18000000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 0.0000001,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:45
+2026-01-06 02:58:40.628718 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 02:59:06.260826 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 1800000,
+                "advanceSmoothMs": 18000000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 0.0000001,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:46
+2026-01-06 02:59:06.260882 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 03:25:55.128574 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:47
+2026-01-06 03:25:55.128708 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 03:26:25.539374 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 2,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:48
+2026-01-06 03:26:25.539494 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 03:28:56.673312 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 30000,
+                "advanceSmoothMs": 16200000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 0.000001,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:49
+2026-01-06 03:28:56.673454 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 03:30:26.700814 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 30000,
+                "advanceSmoothMs": 16200000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 0.000001,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:50
+2026-01-06 03:30:26.700880 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 04:02:46.349463 [info] : Received config update - Group: test, Key: a, Value: :15
+2026-01-06 04:02:46.349556 [info] : Updating service config - Group: test, Key: a
+2026-01-06 05:29:49.740902 [info] : Received config update - Group: Global, Key: general, Value: {
+  "_comment": "Global: GlobalGeneral",
+  "transferMode": false,
+  "reconcileIntervalS": 60,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+}:34
+2026-01-06 05:29:49.741019 [info] : Updating service config - Group: Global, Key: general
+2026-01-06 05:32:34.157561 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    }
+  }
+}:60
+2026-01-06 05:32:34.157650 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 05:34:57.180094 [info] : Received config update - Group: test, Key: b, Value: :1
+2026-01-06 05:34:57.180203 [info] : Updating service config - Group: test, Key: b
+2026-01-06 05:35:07.071964 [info] : Received config update - Group: test, Key: a, Value: {}:16
+2026-01-06 05:35:07.072056 [info] : Updating service config - Group: test, Key: a
+2026-01-06 05:35:14.132651 [info] : Received config update - Group: test, Key: b, Value: {}:2
+2026-01-06 05:35:14.132712 [info] : Updating service config - Group: test, Key: b
+2026-01-06 05:37:15.981458 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 60000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:51
+2026-01-06 05:37:15.981520 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 05:44:45.668193 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 60000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:52
+2026-01-06 05:44:45.668267 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 05:53:01.293381 [info] : Received config update - Group: Global, Key: general, Value: {
+  "transferMode": false,
+  "reconcileIntervalS": 60,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+}:35
+2026-01-06 05:53:01.293484 [info] : Updating service config - Group: Global, Key: general
+2026-01-06 05:53:53.778202 [info] : Received config update - Group: Global, Key: general, Value: {
+  "transferMode": false,
+  "reconcileIntervalS": 60,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+}:36
+2026-01-06 05:53:53.778317 [info] : Updating service config - Group: Global, Key: general
+2026-01-06 05:55:10.292012 [info] : Received config update - Group: Global, Key: staleness, Value: {
+  "_comment": "Global: Staleness",
+  "crossRegionBufferMs": {
+    "HK": {
+      "SG": 15,
+      "LDN": 75,
+      "TKY": 21
+    },
+    "SG": {
+      "HK": 15,
+      "LDN": 75,
+      "TKY": 33
+    },
+    "LDN": {
+      "HK": 75,
+      "SG": 75,
+      "TKY": 70
+    },
+    "TKY": {
+      "HK": 21,
+      "SG": 33,
+      "LDN": 70
+    }
+  },
+  "depthStalenessMs": {
+    "BNSP": {
+      "DEFAULT": 300
+    },
+    "BNUM": {
+      "DEFAULT": 300,
+      "BTC-USDT-260327.BNUM": 10000000 //work
+    },
+    "BNCM": {
+      "DEFAULT": 300
+    },
+    "GTUN": {
+      "DEFAULT": 300
+    },
+    "BGUN": {
+      "DEFAULT": 3000000000
+    },
+    "HLUM": {
+      "DEFAULT": 3000000000
+    }
+  },
+  "mdsStalenessMs": 200,
+  "rawMDSStalenessMs": 300,
+  "noArbStalenessMs": 300,
+  "aggBookStalenessMs": 300,
+  "foStalenessMs": 3000,
+  "qcpStalenessMs": 2000
+}:16
+2026-01-06 05:55:10.292084 [info] : Updating service config - Group: Global, Key: staleness
+2026-01-06 05:56:09.615841 [info] : Received config update - Group: Global, Key: staleness, Value: {
+  "crossRegionBufferMs": {
+    "HK": {
+      "SG": 15,
+      "LDN": 75,
+      "TKY": 21
+    },
+    "SG": {
+      "HK": 15,
+      "LDN": 75,
+      "TKY": 33
+    },
+    "LDN": {
+      "HK": 75,
+      "SG": 75,
+      "TKY": 70
+    },
+    "TKY": {
+      "HK": 21,
+      "SG": 33,
+      "LDN": 70
+    }
+  },
+  "depthStalenessMs": {
+    "BNSP": {
+      "DEFAULT": 300
+    },
+    "BNUM": {
+      "DEFAULT": 300,
+      "BTC-USDT-260327.BNUM": 10000000 //work
+    },
+    "BNCM": {
+      "DEFAULT": 300
+    },
+    "GTUN": {
+      "DEFAULT": 300
+    },
+    "BGUN": {
+      "DEFAULT": 3000000000
+    },
+    "HLUM": {
+      "DEFAULT": 3000000000
+    }
+  },
+  "mdsStalenessMs": 200,
+  "rawMDSStalenessMs": 300,
+  "noArbStalenessMs": 300,
+  "aggBookStalenessMs": 300,
+  "foStalenessMs": 3000,
+  "qcpStalenessMs": 2000
+}:17
+2026-01-06 05:56:09.615949 [info] : Updating service config - Group: Global, Key: staleness
+2026-01-06 05:57:13.502039 [info] : Received config update - Group: BTC, Key: fo_group, Value: {
+  "groups": {
+    "260327": {
+      "symbols": [
+        "BTC-USD-260327.BNCM",
+        "BTC-USDT-260327.BNUM"
+      ],
+      "initExposureUSD": 0,
+      "fairLevel": 0,
+      "minThetaPerK": 7.2,
+      "thetaPerKPerDay": 0.16
+    },
+    "BTC-PERP": {
+      "symbols": [
+        "BTC-USD-SWAP.BNCM",
+        "BTC-USDC-SWAP.BNUM",
+        "BTC-USDT-SWAP.BNUM",
+        "BTC-USDT-SWAP.GTUN",
+        "BTC-USDT-SWAP.BGUN",
+        "BTC-USD-SWAP.BGUN",
+        "BTC-USDC-SWAP.HLUM"
+      ],
+      "initExposureUSD": 0,
+      "fairLevel": 0,
+      "minThetaPerK": 2.7,
+      "thetaPerKPerDay": 2.7
+    }
+  }
+}:13
+2026-01-06 05:57:13.502133 [info] : Updating service config - Group: BTC, Key: fo_group
+2026-01-06 06:01:47.902439 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 60000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.022,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:53
+2026-01-06 06:01:47.902493 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 06:09:15.704159 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:61
+2026-01-06 06:09:15.704215 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:16:27.346099 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:62
+2026-01-06 06:16:27.346167 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:22:35.098367 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:63
+2026-01-06 06:22:35.098473 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:24:25.803586 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 10,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:64
+2026-01-06 06:24:25.803701 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:28:18.451485 [info] : Received config update - Group: Global, Key: fees, Value: {
+  "fees": {
+    "BNUM": {
+      "DEFAULT.BNUM": {
+        "maker": -0.15,
+        "taker": 2
+      }
+    },
+    "BNCM": {
+      "DEFAULT.BNCM": {
+        "maker": -0.15,
+        "taker": 2
+      }
+    },
+    "BNSP": {
+      "DEFAULT.BNSP": {
+        "maker": -0.15,
+        "taker": 2
+      },
+      "BTC-FDUSD.BNSP": {
+        "maker": -0.3,
+        "taker": 3
+      }
+    },
+    "GTUN": {
+      "DEFAULT-USDT-SWAP.GTUN": {
+        "maker": -1,
+        "taker": 2
+      },
+      "DEFAULT-USDT.GTUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    },
+    "BGUN": {
+      // "DEFAULT-USDT-SWAP.BGUN": {
+      //   "maker": -1,
+      //   "taker": 2
+      // },
+      "DEFAULT.BGUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    },
+    "HLUM": {
+      "DEFAULT-USDT-SWAP.BGUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    }
+  }
+}:18
+2026-01-06 06:28:18.451596 [info] : Updating service config - Group: Global, Key: fees
+2026-01-06 06:30:43.378335 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 10,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:65
+2026-01-06 06:30:43.378518 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:42:12.404137 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 60000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //hyperLiquid
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.022,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:54
+2026-01-06 06:42:12.404196 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 06:43:23.323566 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 10,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:66
+2026-01-06 06:43:23.323697 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:48:32.503954 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:67
+2026-01-06 06:48:32.504017 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 06:55:15.301599 [info] : Received config update - Group: test, Key: b, Value: :3
+2026-01-06 06:55:15.301655 [info] : Updating service config - Group: test, Key: b
+2026-01-06 06:55:26.799057 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:68
+2026-01-06 06:55:26.799112 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:20:18.721550 [info] : Received config update - Group: Global, Key: fees, Value: {
+  "fees": {
+    "BNUM": {
+      "DEFAULT.BNUM": {
+        "maker": -0.15,
+        "taker": 2
+      }
+    },
+    "BNCM": {
+      "DEFAULT.BNCM": {
+        "maker": -0.15,
+        "taker": 2
+      }
+    },
+    "BNSP": {
+      "DEFAULT.BNSP": {
+        "maker": -0.15,
+        "taker": 2
+      },
+      "BTC-FDUSD.BNSP": {
+        "maker": -0.3,
+        "taker": 3
+      }
+    },
+    "GTUN": {
+      "DEFAULT-USDT-SWAP.GTUN": {
+        "maker": -1,
+        "taker": 2
+      },
+      "DEFAULT-USDT.GTUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    },
+    "BGUN": {
+      // "DEFAULT-USDT-SWAP.BGUN": {
+      //   "maker": -1,
+      //   "taker": 2
+      // },
+      "DEFAULT.BGUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    },
+    "HLUM": {
+      "DEFAULT-USDC-SWAP.BGUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    }
+  }
+}:19
+2026-01-06 07:20:18.721666 [info] : Updating service config - Group: Global, Key: fees
+2026-01-06 07:20:48.059547 [info] : Received config update - Group: Global, Key: fees, Value: {
+  "fees": {
+    "BNUM": {
+      "DEFAULT.BNUM": {
+        "maker": -0.15,
+        "taker": 2
+      }
+    },
+    "BNCM": {
+      "DEFAULT.BNCM": {
+        "maker": -0.15,
+        "taker": 2
+      }
+    },
+    "BNSP": {
+      "DEFAULT.BNSP": {
+        "maker": -0.15,
+        "taker": 2
+      },
+      "BTC-FDUSD.BNSP": {
+        "maker": -0.3,
+        "taker": 3
+      }
+    },
+    "GTUN": {
+      "DEFAULT-USDT-SWAP.GTUN": {
+        "maker": -1,
+        "taker": 2
+      },
+      "DEFAULT-USDT.GTUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    },
+    "BGUN": {
+      // "DEFAULT-USDT-SWAP.BGUN": {
+      //   "maker": -1,
+      //   "taker": 2
+      // },
+      "DEFAULT.BGUN": {
+        "maker": -1,
+        "taker": 2
+      }
+    },
+    "HLUM": {
+      "DEFAULT-USDC-SWAP.HLUM": {
+        "maker": -1,
+        "taker": 2
+      }
+    }
+  }
+}:20
+2026-01-06 07:20:48.059614 [info] : Updating service config - Group: Global, Key: fees
+2026-01-06 07:22:07.645384 [info] : Received config update - Group: Global, Key: staleness, Value: {
+  "crossRegionBufferMs": {
+    "HK": {
+      "SG": 15,
+      "LDN": 75,
+      "TKY": 21
+    },
+    "SG": {
+      "HK": 15,
+      "LDN": 75,
+      "TKY": 33
+    },
+    "LDN": {
+      "HK": 75,
+      "SG": 75,
+      "TKY": 70
+    },
+    "TKY": {
+      "HK": 21,
+      "SG": 33,
+      "LDN": 70
+    }
+  },
+  "depthStalenessMs": {
+    "BNSP": {
+      "DEFAULT": 300
+    },
+    "BNUM": {
+      "DEFAULT": 300,
+      "BTC-USDT-260327.BNUM": 10000000 //work
+    },
+    "BNCM": {
+      "DEFAULT": 300
+    },
+    "GTUN": {
+      "DEFAULT": 300
+    },
+    "BGUN": {
+      "DEFAULT": 3000000000
+    },
+    "HLUM": {
+      "DEFAULT": 300
+    }
+  },
+  "mdsStalenessMs": 200,
+  "rawMDSStalenessMs": 300,
+  "noArbStalenessMs": 300,
+  "aggBookStalenessMs": 300,
+  "foStalenessMs": 3000,
+  "qcpStalenessMs": 2000
+}:18
+2026-01-06 07:22:07.645491 [info] : Updating service config - Group: Global, Key: staleness
+2026-01-06 07:36:04.920026 [info] : Received config update - Group: Global, Key: staleness, Value: {
+  "crossRegionBufferMs": {
+    "HK": {
+      "SG": 15,
+      "LDN": 75,
+      "TKY": 21
+    },
+    "SG": {
+      "HK": 15,
+      "LDN": 75,
+      "TKY": 33
+    },
+    "LDN": {
+      "HK": 75,
+      "SG": 75,
+      "TKY": 70
+    },
+    "TKY": {
+      "HK": 21,
+      "SG": 33,
+      "LDN": 70
+    }
+  },
+  "depthStalenessMs": {
+    "BNSP": {
+      "DEFAULT": 300
+    },
+    "BNUM": {
+      "DEFAULT": 300,
+      "BTC-USDT-260327.BNUM": 10000000 //work
+    },
+    "BNCM": {
+      "DEFAULT": 300
+    },
+    "GTUN": {
+      "DEFAULT": 300
+    },
+    "BGUN": {
+      "DEFAULT": 3000000000
+    },
+    "HLUM": {
+      "DEFAULT": 1000
+    }
+  },
+  "mdsStalenessMs": 200,
+  "rawMDSStalenessMs": 300,
+  "noArbStalenessMs": 300,
+  "aggBookStalenessMs": 300,
+  "foStalenessMs": 3000,
+  "qcpStalenessMs": 2000
+}:19
+2026-01-06 07:36:04.920088 [info] : Updating service config - Group: Global, Key: staleness
+2026-01-06 07:38:08.758183 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      //"HLUM"
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:69
+2026-01-06 07:38:08.758261 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:39:47.368240 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:70
+2026-01-06 07:39:47.368388 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:41:29.625480 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      // "BNUM",
+      "GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:71
+2026-01-06 07:41:29.625589 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:42:02.513463 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM",
+      "BNUM"
+      //"GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:72
+2026-01-06 07:42:02.513519 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:45:54.347190 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      "BNSP",
+      "BNCM"
+      //"BNUM"
+      //"GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:73
+2026-01-06 07:45:54.347253 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:49:32.042737 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      "BNCM"
+      //"BNUM"
+      //"GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:74
+2026-01-06 07:49:32.042802 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:50:39.347064 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      "BNCM"
+      //"BNUM"
+      //"GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:75
+2026-01-06 07:50:39.347188 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:50:54.080439 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 2000000,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      "BNCM"
+      //"BNUM"
+      //"GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:76
+2026-01-06 07:50:54.080553 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 07:51:35.054257 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 60000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20000000,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //hyperLiquid
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.022,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:55
+2026-01-06 07:51:35.054316 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 07:54:02.652737 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20000000,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //hyperLiquid
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.022,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:56
+2026-01-06 07:54:02.652888 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 07:59:29.804722 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //hyperLiquid
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.022,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:57
+2026-01-06 07:59:29.804843 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 07:59:39.270786 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      "BNCM"
+      //"BNUM"
+      //"GTUN"
+      //"HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:77
+2026-01-06 07:59:39.270900 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 08:00:00.592198 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM"
+      //"GTUN"
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:78
+2026-01-06 08:00:00.592330 [info] : Updating service config - Group: BTC, Key: general
+2026-01-06 08:00:59.745655 [info] : Received config update - Group: BTC, Key: fo_instrument, Value: //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": -5,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //hyperLiquid
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.0066,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+}:58
+2026-01-06 08:00:59.745716 [info] : Updating service config - Group: BTC, Key: fo_instrument
+2026-01-06 08:04:15.997274 [info] : Received config update - Group: BTC, Key: general, Value: {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+}:79
+2026-01-06 08:04:15.997431 [info] : Updating service config - Group: BTC, Key: general
