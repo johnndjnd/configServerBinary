@@ -1,0 +1,8057 @@
+2026-01-12 02:51:04.811868 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      "GTUN",
+      // "HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 02:51:31.935219 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      "GTUN",
+      // "HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:00:40.101368 [info] : 配置组 Global 的配置项 general 的值 {
+  "transferMode": false,
+  "reconcileIntervalS": 1,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+} 更新成功。
+2026-01-12 05:00:49.964516 [info] : 配置组 Global 的配置项 general 的值 {
+  "transferMode": false,
+  "reconcileIntervalS": 60,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+} 更新成功。
+2026-01-12 05:32:18.055516 [info] : 配置组 BTC 的配置项 fo_instrument 的值 //Binance Regular
+{
+    "instruments": {
+        "BTC-USDT-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0.002,
+                "fairLevel": 1,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.0025,
+                "sensitivityDailyPerBp": 0.0025,
+                "maxPosn": 0.005,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDC-SWAP.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 0.002,
+                "sensitivityDailyPerBp": 0.002,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120000,
+                "advanceSmoothMs": 600000,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USDT-260327.BNUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.0007,
+                "sensitivityDailyPerBp": 0.0385,
+                "maxPosn": 0.02,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            }
+        },
+        "BTC-USD-260327.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 100,
+                "sensitivityPerBp": 0.6,
+                "sensitivityDailyPerBp": 33,
+                "maxPosn": 20,
+                "smoothDelta": 0.3,
+                "healing1s": 0.075
+            }
+        },
+        "BTC-USD-SWAP.BNCM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 5.0,
+                "sensitivityPerBp": 2,
+                "sensitivityDailyPerBp": 2,
+                "maxPosn": 18,
+                "smoothDelta": 35000,
+                "healing1s": 6000
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //gateio
+        "BTC-USDT-SWAP.GTUN": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 2,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //bitget
+        "BTC-USDT-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDT",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 25,
+                "sensitivityDailyPerBp": 25,
+                "maxPosn": 200,
+                "smoothDelta": 10,
+                "healing1s": 2.5
+            },
+            "fundingRate": {
+                "fundingMulti": 1,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        "BTC-USD-SWAP.BGUN": { //assume 0.0001 contract size for now
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USD",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 0,
+                "sensitivityPerBp": 60,
+                "sensitivityDailyPerBp": 60,
+                "maxPosn": 2000,
+                "smoothDelta": 36,
+                "healing1s": 3.6
+            },
+            "fundingRate": {
+                "fundingMulti": 1,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 8,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        },
+        //hyperLiquid
+        "BTC-USDC-SWAP.HLUM": {
+            "centerPriceParam": {
+                "baseCcy": "BTC",
+                "quoteCcy": "USDC",
+                "initPosn": 0,
+                "fairLevel": 0,
+                "bidAskOffset": 1,
+                "sensitivityPerBp": 0.0022,
+                "sensitivityDailyPerBp": 0.0022,
+                "maxPosn": 0.0066,
+                "smoothDelta": 0.001,
+                "healing1s": 0.00025
+            },
+            "fundingRate": {
+                "fundingMulti": 1.2,
+                "smoothMs": 120,
+                "advanceSmoothMs": 300,
+                "fundingIntervalHr": 1,
+                "fundingCapBps": 30,
+                "autoAdjInterval": true
+            }
+        }
+    }
+} 更新成功。
+2026-01-12 05:54:59.270531 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 1
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      "GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:55:18.850196 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      "GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:55:55.840630 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      //"GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:56:23.092888 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      "BNCM"
+      //"BNUM",
+      //"GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:56:37.036649 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      //"GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:57:16.748631 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      "GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:57:28.414458 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      //"BNSP",
+      //"BNCM"
+      //"BNUM",
+      "GTUN"
+      // "HLUM",
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    //"BTC-USDC.BNSP",
+    //gate
+    //"BTC-USDT-SWAP.GTUN",
+    //"BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:59:25.479954 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:59:42.591891 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 05:59:58.863036 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      // "BNUM",
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:00:12.500762 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:00:30.885429 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:00:48.332451 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:03:00.319074 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:03:15.516599 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:03:39.613084 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:04:00.100667 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:04:12.539441 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM"
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 06:04:20.289654 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM"
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:25:55.026268 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM"
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:26:24.191477 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM"
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:27:45.058213 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM"
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:29:47.137841 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      // "BNCM"
+      // "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:29:56.464741 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM"
+      // "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:30:05.934125 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:37:44.435173 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:37:51.571574 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:37:59.487689 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:38:13.239525 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      //"BNUM"
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 07:38:49.075204 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 60,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      //"BNUM"
+      // "GTUN",
+      "HLUM",
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 08:07:36.572113 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 1,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      "BNUM"
+      // "GTUN",
+      // "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 08:10:05.034942 [info] : 配置组 Global 的配置项 general 的值 {
+  "transferMode": false,
+  "reconcileIntervalS": 1,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+} 更新成功。
+2026-01-12 08:10:13.836406 [info] : 配置组 Global 的配置项 general 的值 {
+  "transferMode": false,
+  "reconcileIntervalS": 60,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+} 更新成功。
+2026-01-12 08:16:39.094752 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 1,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      "BNCM",
+      //"BNUM"
+      // "GTUN",
+      // "HLUM"
+      "BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 08:21:21.233402 [info] : 配置组 Global 的配置项 general 的值 {
+  "transferMode": false,
+  "reconcileIntervalS": 1,
+  "minOrderSize": { //no default value 
+    "BTC": 0.000000001,
+    "USD": 10,
+    "USDT": 10,
+    "USDC": 10
+  },
+  "minBalExclExch": {
+    "BTC": {
+      "DEFAULT": -0.001,
+      "BNSP": -10,
+      "GTUN": -0.001
+    },
+    "USDT": {
+      "DEFAULT": -10000
+      //"BNSP": 50,
+      //"GTUN": 100
+    },
+    "USDC": {
+      "BNSP": -10000
+    },
+    "FDUSD": {
+      "BNSP": -10000
+    }
+  },
+  "targetDelta": {
+    "BTC": 0,
+    "ETH": 400,
+    "SOL": 200,
+    "DOGE": 1000
+  },
+  "deltaRange": {
+    "BTC": [
+      -2,
+      2
+    ],
+    "ETH": [
+      -100,
+      100
+    ],
+    "SOL": [
+      -300,
+      300
+    ]
+  }
+} 更新成功。
+2026-01-12 09:19:09.114184 [info] : 配置组 test 的配置项 general 的值 {
+  "enabledSymbols": [
+    //BN
+    // "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    // "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN"
+    //Hyperliquid
+    // "BTC-USDC-SWAP.HLUM"
+  ]
+} 更新成功。
+2026-01-12 09:19:26.250383 [info] : 配置组 test 的配置项 general 的值 {
+  "enabledSymbols": [
+    //BN
+    // "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    // "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    "BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ]
+} 更新成功。
+2026-01-12 09:47:24.842210 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 1,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 09:54:19.174959 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 1,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN"
+    //Hyperliquid
+    //"BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
+2026-01-12 10:03:21.818775 [info] : 配置组 BTC 的配置项 general 的值 {
+  "tradeCcy": "BTC",
+  "reconcileIntervalS": 1,
+  "tradingAccForExch": {
+    // "OKEX": "LCNOCT12", 
+    // "DERIBIT": "mmoctl5deribit", 
+    // "BNSP": "mmoctl5_virtual", 
+    // "KRAKEN": "MMOCTL5_FUT", 
+    // "OKX_EU": "LCNOCTEEA2", 
+    // "BYBIT": "NA"
+  },
+  "maxOrderSize": {
+    "DEFAULT": 0.02,
+    "BTC-USD-SWAP.BNCM": 20,
+    "BTC-USD-260327.BNCM": 20,
+    "BTC-USD-SWAP.BGUN": 2000,
+    "BTC-USDT-SWAP.BNUM": 0.02,
+    "BTC-USDT-SWAP.GTUN": 200,
+    "BTC-USDT-SWAP.BGUN": 200,
+    "BTC-USDC-SWAP.HLUM": 2
+  },
+  "indexSymbolSources": [
+    {
+      "type": "index",
+      "symbol": "BTC-USD-SWAP.BNCM"
+    },
+    {
+      "type": "index",
+      "symbol": "BTC-USDC-SWAP.BNUM"
+    },
+    {
+      "type": "spotMid",
+      "symbol": "BTC-USDT.BNSP"
+    }
+  ],
+  "exclExchLvlDomiThld": {
+    "DERIBIT": 5,
+    "KRAKEN": 4
+  },
+  "depthPricePrecision": {
+    "DEFAULT": 0.0001,
+    "BTC-USDT.GTUN": 0.0001
+  },
+  "bookDepthLevels": {
+    "DEFAULT": 5,
+    "BTC-USDT-SWAP.BNUM": 5
+  },
+  "symbolForIndexPrice": [
+    "BTC-USD-INDEX.BNCM",
+    "BTC-USDC.BNSP",
+    "BTC-USDT.BNSP"
+  ],
+  "hedgeExchanges": {
+    "MS1": [
+      // "BNSP",
+      //"BNCM",
+      //"BNUM"
+      // "GTUN",
+      "HLUM"
+      //"BGUN"
+    ],
+    "TK1": [
+      "BNSP",
+      "BNCM",
+      "BNUM",
+      "GTUN",
+      "BGUN"
+    ]
+  },
+  "aggBookExcludeSymbols": [
+    //"BTC-USDT.BN", 
+    //"BTC-USDC-SWAP.BNUM"
+  ],
+  "enabledSymbols": [
+    //BN
+    "BTC-USDT-SWAP.BNUM",
+    "BTC-USDC-SWAP.BNUM",
+    "BTC-USDT-260327.BNUM",
+    "BTC-USD-260327.BNCM",
+    "BTC-USD-SWAP.BNCM",
+    "BTC-USDT.BNSP",
+    //"BTC-FDUSD.BNSP",
+    "BTC-USDC.BNSP",
+    //gate
+    "BTC-USDT-SWAP.GTUN",
+    "BTC-USDT.GTUN",
+    //bitget
+    "BTC-USDT-SWAP.BGUN",
+    "BTC-USD-SWAP.BGUN",
+    //Hyperliquid
+    "BTC-USDC-SWAP.HLUM"
+  ],
+  "instrumentMeta": {
+    "BTC-USDT.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-FDUSD.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.BNSP": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDC.GTUN": {
+      "kind": "Spot",
+      "ticksize": 0.01
+    },
+    "BTC-USDT-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BGUN": {
+      "kind": "Future",
+      "ticksize": 0.0001,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDT-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 0.0001,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-SWAP.GTUN": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USDC-SWAP.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    },
+    "BTC-USD-260327.BNCM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": true,
+        "contract_multiplier": 100,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDT-260327.BNUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。

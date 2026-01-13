@@ -3763,4 +3763,19 @@
       "kind": "Future",
       "ticksize": 0.01,
       "future_meta": {
-        "is_in
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 1774598400000000000
+      }
+    },
+    "BTC-USDC-SWAP.HLUM": {
+      "kind": "Future",
+      "ticksize": 0.01,
+      "future_meta": {
+        "is_inverse": false,
+        "contract_multiplier": 1,
+        "expiry_unix_time_ns": 0
+      }
+    }
+  }
+} 更新成功。
